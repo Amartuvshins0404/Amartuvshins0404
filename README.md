@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Amartuvshin%20Surenjav&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer&descSize=16&descAlignY=55&descColor=8b949e&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Amartuvshin%20Surenjav&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%2C%20Mobile%20%26%20AI%20Agent%20Engineer&descSize=16&descAlignY=55&descColor=8b949e&animation=fadeIn" alt="Amartuvshin Surenjav, Full-Stack, Mobile and AI Agent Engineer in Ulaanbaatar, Mongolia"/>
 
 <!-- TYPING SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=60&lines=Software+engineer+building+AI+agents;Agentic+workflows%2C+MCP+servers%2C+full-stack+systems" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=60&lines=Mobile+apps%2C+websites+and+enterprise+AI+agents;Open+to+freelance+%26+contract+work" alt="Mobile apps, websites and enterprise AI agents. Open to freelance and contract work." /></a>
 
 <br/>
 
@@ -15,6 +15,12 @@
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Amaraa0404/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amartovision/)
 [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amartuvshins0404)
+
+**Full-stack, mobile and AI agent engineer in Ulaanbaatar, Mongolia. Open to freelance and contract work.**
+
+I build mobile apps (React Native, Expo), websites and web apps (Next.js) and AI agent workflows for enterprise systems.
+
+[info@amartuvshin.com](mailto:info@amartuvshin.com) · [Hire me](https://amartuvshin.com/hire)
 
 </div>
 
@@ -29,14 +35,18 @@
 ```yaml
 name: Amartuvshin Surenjav
 location: Ulaanbaatar, Mongolia
-role: Software Engineer @ erxes Mongolia LLC
+role: Full-Stack, Mobile & AI Agent Engineer · Software Engineer @ erxes Mongolia LLC
+availability: open to freelance & contract work
+contact: info@amartuvshin.com
 education: B.S. Cybersecurity — MUST-SICT (in progress)
 day_job:
-  - Application security on a source-available Experience OS
-  - Vulnerability triage & fix pipelines
+  - erxes-agent: durable Mastra agents with permission-checked tools and human approval
+  - erxes XOS mobile app (React Native, on Google Play)
   - Features across an Nx-powered GraphQL Federation monorepo
+  - Application security and vulnerability triage
 off_the_clock:
   shipped:
+    - delivery platform # merchant, ops and Expo driver apps on Cloudflare
     - flint.mn       # Mongolia-native dating platform
     - voices.mn      # multi-tenant newsroom CMS
     - devscomm.com   # Mongolian dev community hub
@@ -62,6 +72,11 @@ philosophy: Writing code since before the AI explosion — use AI to amplify
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-161618?style=flat-square&logo=shadcnui&logoColor=white)
+
+#### Mobile
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 
 #### Backend
 
@@ -117,6 +132,28 @@ philosophy: Writing code since before the AI explosion — use AI to amplify
 
 <div align="center">
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### [erxes XOS Mobile](https://play.google.com/store/apps/details?id=com.erxesxos)
+**Google Play** · Mobile · Open Source CRM
+
+Official mobile companion to the erxes Experience OS: contacts, deal pipelines, team inbox and tasks in your pocket.
+
+`React Native` · `TypeScript` · `GraphQL`
+
+</td>
+<td width="50%" valign="top">
+
+### [Delivery Platform](https://amartuvshin.com/blog/delivery-platform-case-study)
+**Case study** · Mobile · Logistics
+
+Three-sided delivery platform for Mongolia: merchant, ops and driver apps in one type-safe monorepo, with an Expo driver app on Cloudflare.
+
+`React Native` · `Expo` · `Elysia` · `Cloudflare D1` · `Drizzle`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
