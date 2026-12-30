@@ -16,6 +16,18 @@ Software engineer at [erxes Inc](https://github.com/erxes/erxes). Full-stack, mo
 <a href="https://piano.mn">Piano.mn</a>   Mongolian Piano Association
 </pre>
 
-TypeScript, React Native, Next.js, Node.js, GraphQL, PostgreSQL, Cloudflare, Mastra, MCP, application security
+I do:
+
+- System design and architecture
+- Enterprise system management
+- Fine-tuning and machine learning
+- Cybersecurity
+- Platform development (web, app, desktop, business automation)
+- Database architecture
+- Tech debt (probably that guy who deals with it)
+- Business logic
+- Networking
+- UI/UX design
+- Probably anything you would expect from the "IT guy"
 
 [Portfolio](https://amartuvshin.com) · [Email](mailto:info@amartuvshin.com) · [Blog](https://amartuvshin.com/blog) · [X](https://x.com/Amaraa2404) · [Facebook](https://www.facebook.com/Amaraa0404/) · [Instagram](https://www.instagram.com/amartovision/)
