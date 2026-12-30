@@ -5,9 +5,7 @@
   </picture>
 </a>
 
-Full-stack, mobile and AI agent engineer in Ulaanbaatar, Mongolia. Software engineer at [erxes](https://github.com/erxes/erxes).
-
-**Open to freelance and contract work: [info@amartuvshin.com](mailto:info@amartuvshin.com) or [hire me](https://amartuvshin.com/hire).**
+Software engineer at [erxes Inc](https://github.com/erxes/erxes). Full-stack, mobile and AI agents, in Ulaanbaatar, Mongolia.
 
 <pre>
 <a href="https://play.google.com/store/apps/details?id=com.erxesxos">erxes XOS</a>  mobile CRM on Google Play
@@ -20,4 +18,4 @@ Full-stack, mobile and AI agent engineer in Ulaanbaatar, Mongolia. Software engi
 
 TypeScript, React Native, Next.js, Node.js, GraphQL, PostgreSQL, Cloudflare, Mastra, MCP, application security
 
-[Portfolio](https://amartuvshin.com) · [Blog](https://amartuvshin.com/blog) · [X](https://x.com/Amaraa2404) · [Facebook](https://www.facebook.com/Amaraa0404/) · [Instagram](https://www.instagram.com/amartovision/)
+[Portfolio](https://amartuvshin.com) · [Email](mailto:info@amartuvshin.com) · [Blog](https://amartuvshin.com/blog) · [X](https://x.com/Amaraa2404) · [Facebook](https://www.facebook.com/Amaraa0404/) · [Instagram](https://www.instagram.com/amartovision/)
